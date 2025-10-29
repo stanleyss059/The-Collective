@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="login.css" rel="stylesheet" type="text/css" />
+  <title>Login Page</title>
+</head>
+<body>
+  <div class="content">
+    <div class="img">
+      <img class="imgs" src="./loginimg.png"/>
+    </div>
+    <div class="info">
+      <div class="form">
+        <p class="welcometxt">Welcome back!</p>
+        <form>
+          <label for="email">Email</label>
+          <input type="text" placeholder="example@gmail.com" required />
+
+          <label for="password">Password</label>
+          <input type="password" placeholder="Password" required />
+
+          <div class="options">
+            <label class="remember">
+              <input type="checkbox" class="checkbox" />
+              Keep me logged in
+            </label>
+            <a href="#" class="forgot">Forgot Password?</a>
+          </div>
+
+          <button class="Loginbtn" type="submit">Login</button>
+        </form>
+
+        <div class="divider">
+          <hr />
+          <p>Or</p>
+          <hr />
+        </div>
+
+        <div class="social-login">
+          <button class="icon-btn">
+            <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google" />
+          </button>
+          <button class="icon-btn">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple" />
+          </button>
+          <button class="icon-btn">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook" />
+          </button>
+        </div>
+
+        <div class="register-link">
+          <p>New here? <a href="SignUp.html">Register</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
